@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+._*
+*.Rhistory
+.Rproj.user/
+.ipynb_checkpoints/
